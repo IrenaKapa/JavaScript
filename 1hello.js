@@ -1,0 +1,1 @@
+console.log("Hello World!"); // Prints Hello world in std output.
